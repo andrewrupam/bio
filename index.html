@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Andrew Rupam (Rupam Paul) — Portfolio</title>
+  <meta name="description" content="Portfolio of Andrew Rupam (official: Rupam Paul) — ECE student, ML enthusiast, artist, writer, and creator." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a href="#" class="brand">Andrew Rupam<span class="dim"> / Rupam Paul</span></a>
+      <button class="nav__toggle" aria-label="Toggle menu">☰</button>
+      <nav class="nav__links">
+        <a href="#about">About</a>
+        <a href="#sections">Explore</a>
+        <a href="#projects">Projects</a>
+        <a href="#papers">Papers</a>
+        <a href="#blog">Blog</a>
+        <a href="#creative">Creative</a>
+        <a href="#contact" class="btn btn--sm">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+      <!-- Background image overlay -->
+  <div class="hero__image-bg"></div>
+    <div class="hero__bg">
+      <div class="blob b1"></div>
+      <div class="blob b2"></div>
+      <div class="blob b3"></div>
+    </div>
+
+    <div class="container hero__content">
+      <div class="hero__left">
+        <h1>Hi, I’m <span class="accent">Andrew Rupam</span></h1>
+        <p class="tagline">ECE student • ML & AI learner • Artist & Writer • Future educator</p>
+        <p class="sub">
+          I build things at the intersection of <strong>engineering, art, and learning</strong>.  
+          Official name: <strong>Rupam Paul</strong>. I love turning ideas into projects, papers, and
+          creative explorations that people can learn from.
+        </p>
+
+        <div class="cta">
+          <a href="#sections" class="btn">Explore my work</a>
+          <a href="#contact" class="btn btn--ghost">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero__right">
+        <div class="avatar">
+          <!-- Replace with your image path -->
+          <img src="assets/me.jpg" alt="Portrait of Andrew Rupam (Rupam Paul)" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!-- Quick Sections (interactive tiles) -->
+  <section id="sections" class="sections">
+    <div class="container">
+      <h2 class="section-title">What do you want to see?</h2>
+      <div class="tiles">
+        <a href="#projects" class="tile">
+          <div class="tile__icon">🧠</div>
+          <h3>Projects</h3>
+          <p>Engineering, ML, and creative builds.</p>
+        </a>
+        <a href="#papers" class="tile">
+          <div class="tile__icon">📄</div>
+          <h3>Papers</h3>
+          <p>Writing, reviews, and research notes.</p>
+        </a>
+        <a href="#blog" class="tile">
+          <div class="tile__icon">✍️</div>
+          <h3>Blog</h3>
+          <p>Art, science, tech, and philosophy.</p>
+        </a>
+        <a href="#creative" class="tile">
+          <div class="tile__icon">🎨</div>
+          <h3>Creative</h3>
+          <p>Art, street photography, music & more.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container about__grid">
+      <div>
+        <h2 class="section-title">About me</h2>
+        <p>
+          I’m a second-year <strong>ECE</strong> undergrad who loves <strong>machine learning</strong> and
+          <strong>mathematical thinking</strong>. I also sketch, write, do street photography, make music,
+          and study <strong>philosophy & psychology</strong>. My long-term goal is to become a
+          <strong>professor</strong> who teaches and builds meaningful projects that simplify learning.
+        </p>
+        <ul class="badges">
+          <li>ML with Python (Coursera)</li>
+          <li>Touch typing: ~57 WPM</li>
+          <li>Calisthenics & cubing enthusiast</li>
+          <li>Art @ <em>@rupam__arts</em></li>
+        </ul>
+      </div>
+      <div class="about__card">
+        <h3>Focus areas</h3>
+        <ul>
+          <li>AI/ML for engineering & education</li>
+          <li>Data visualization & creative coding</li>
+          <li>Writing & science communication</li>
+          <li>Human learning & pedagogy</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="content">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card__tag">ML</div>
+          <h3>Simple ML Playground</h3>
+          <p>A sandbox for experimenting with classical ML models and visualizing decision boundaries.</p>
+          <div class="card__meta">
+            <span>Python, scikit-learn</span>
+          </div>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">View repo</a>
+        </article>
+
+        <article class="card">
+          <div class="card__tag">ECE</div>
+          <h3>Signal Processing Notes</h3>
+          <p>Concise notes & interactive demos for filters, FFTs, and modulation concepts.</p>
+          <div class="card__meta">
+            <span>Python, JS</span>
+          </div>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Docs</a>
+        </article>
+
+        <article class="card">
+          <div class="card__tag">Creative</div>
+          <h3>Generative Art Sketches</h3>
+          <p>Algorithmic artworks blending randomness, symmetry, and motion.</p>
+          <div class="card__meta">
+            <span>p5.js</span>
+          </div>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Gallery</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Papers -->
+  <section id="papers" class="content alt">
+    <div class="container">
+      <h2 class="section-title">Papers & Publications</h2>
+      <div class="list">
+        <div class="list__item">
+          <h3>[Title of your review paper]</h3>
+          <p class="muted">Conference/Journal • Year • Co-authors (if any)</p>
+          <a href="#" target="_blank" rel="noreferrer" class="list__link">PDF / DOI</a>
+        </div>
+        <div class="list__item">
+          <h3>Paper in progress: [Working title]</h3>
+          <p class="muted">Abstract: one-line idea of what you’re exploring.</p>
+          <a href="#" target="_blank" rel="noreferrer" class="list__link">Abstract / Notes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog -->
+  <section id="blog" class="content">
+    <div class="container">
+      <h2 class="section-title">Blog</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card__tag">Learning</div>
+          <h3>What cubing taught me about algorithms</h3>
+          <p>Pattern recognition, heuristics, and muscle memory — lessons that transfer to coding.</p>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Read</a>
+        </article>
+        <article class="card">
+          <div class="card__tag">Art+Math</div>
+          <h3>Sketching Fourier</h3>
+          <p>Visualizing signals as drawings — a friendly bridge between art and DSP.</p>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Read</a>
+        </article>
+        <article class="card">
+          <div class="card__tag">Psych</div>
+          <h3>How we learn: notes from psychology</h3>
+          <p>Spacing, retrieval, interleaving — designing study systems that actually work.</p>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Read</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creative -->
+  <section id="creative" class="content alt">
+    <div class="container">
+      <h2 class="section-title">Creative & Personal</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card__tag">Art</div>
+          <h3>Ink & paper series</h3>
+          <p>Selected artworks and process reels from @rupam__arts.</p>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">View</a>
+        </article>
+        <article class="card">
+          <div class="card__tag">Photo</div>
+          <h3>Street photography</h3>
+          <p>Fragments of city life — light, shadow, and human stories.</p>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Gallery</a>
+        </article>
+        <article class="card">
+          <div class="card__tag">Music</div>
+          <h3>Piano sketches</h3>
+          <p>Short themes and mood pieces; a soundtrack to study & play.</p>
+          <a class="card__link" href="#" target="_blank" rel="noreferrer">Listen</a>
+        </article>
+      </div>
+      <ul class="badges mt">
+        <li>Chess</li>
+        <li>Cubing</li>
+        <li>Typing</li>
+        <li>Philosophy & Psychology</li>
+        <li>Reading</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+    <div class="container contact__grid">
+      <div>
+        <h2 class="section-title">Contact</h2>
+        <p>Reach out for collaborations, learning projects, or just to say hi 👋</p>
+        <ul class="contact__list">
+          <li>Email: <a href="mailto:andrewrupam@example.com">andrewrupam@example.com</a></li>
+          <li>GitHub: <a href="https://github.com/andrewrupam" target="_blank" rel="noreferrer">github.com/andrewrupam</a></li>
+          <li>Instagram (Art): <a href="https://instagram.com/rupam__arts" target="_blank" rel="noreferrer">@rupam__arts</a></li>
+          <li>LinkedIn: <a href="#" target="_blank" rel="noreferrer">Your LinkedIn</a></li>
+        </ul>
+      </div>
+      <form class="form" onsubmit="return false">
+        <label>
+          Name
+          <input type="text" placeholder="Your name" />
+        </label>
+        <label>
+          Email
+          <input type="email" placeholder="you@example.com" />
+        </label>
+        <label>
+          Message
+          <textarea rows="4" placeholder="Write your message..."></textarea>
+        </label>
+        <button class="btn" type="submit" onclick="alert('Form is a placeholder. Connect to a service later!')">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Andrew Rupam / Rupam Paul. All rights reserved.</p>
+      <button class="btn btn--sm btn--ghost" id="themeToggle" aria-label="Toggle theme">Toggle theme</button>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
